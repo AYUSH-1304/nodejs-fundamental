@@ -9,6 +9,8 @@ const addNote = (title,body) => {
     // const duplicationNotes = notes.filter(function (note){
     //     return note.title === title
     // const duplicationNotes = notes.filter((note) => note.title === title)
+
+    
     const duplicationNote = notes.find((note) => note.title === title)
 
     // if (duplicationNotes.length === 0) {
@@ -22,7 +24,13 @@ const addNote = (title,body) => {
     // }else{
     //       console.log(chalk.red.inverse("Note title taken!"))
     // }
-      if (!duplicationNote) {
+    // console.log(duplicationNote)
+    // console.log(title)
+    
+    // debugger
+
+
+    if (!duplicationNote) {
         notes.push({
             title: title,
             body: body
